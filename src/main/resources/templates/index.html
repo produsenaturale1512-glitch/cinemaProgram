@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Filme Cinema</title>
+</head>
+<body>
+<h1>Lista filmelor</h1>
+<ul>
+    <li th:each="film : ${filme}" th:text="${film.titlu} + ' (' + ${film.gen} + ')'"></li>
+</ul>
+</body>
+</html>
